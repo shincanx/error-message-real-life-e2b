@@ -1,0 +1,3 @@
+Write a program that prints the funniest error message for real life:
+"Error DOOR_0x01: your keys are inside, the door is locked, and your phone just hit 2%."
+The program writes exactly that one sentence to $MAKEFUN_OUTPUT_DIR/entry.txt.
